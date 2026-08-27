@@ -18,14 +18,6 @@ An autonomous **ReAct (Reasoning + Acting) Agent** framework built with **LangGr
 - [Install](#install)
 - [Usage](#usage)
 - [Generator & Execution Output](#generator--execution-output)
-- [Badge](#badge)
-- [Example READMEs](#example-readmes)
-- [Related Efforts](#related-efforts)
-- [Maintainers](#maintainers)
-- [Contributing](#contributing)
-- [Contributors](#contributors)
-- [License](#license)
-
 ---
 
 ## Background

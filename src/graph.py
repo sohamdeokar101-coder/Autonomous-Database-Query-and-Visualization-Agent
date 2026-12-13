@@ -1,16 +1,21 @@
-from typing import TypedDict, List, Dict, Any
-from langgraph.graph import StateGraph, END
+from typing import Any, TypedDict
+
+from langgraph.graph import END, StateGraph
+
 from src.agent import run_text_to_sql_agent
+
 
 class AgentState(TypedDict):
     user_query: str
-    result: Dict[str, Any]
+    result: dict[str, Any]
+
 
 def agent_node(state: AgentState) -> AgentState:
     query = state["user_query"]
     res = run_text_to_sql_agent(query)
     state["result"] = res
     return state
+
 
 def build_sql_agent_graph():
     """Builds stateful LangGraph workflow for Text-to-SQL Agent."""

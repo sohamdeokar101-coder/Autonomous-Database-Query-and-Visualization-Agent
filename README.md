@@ -1,5 +1,8 @@
 # 🤖 Autonomous Database Query & Visualization Agent
 
+[![CI](https://github.com/sohamdeokar101-coder/Autonomous-Database-Query-and-Visualization-Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/sohamdeokar101-coder/Autonomous-Database-Query-and-Visualization-Agent/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+
 [![Standard Readme Compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11+-blue.svg?style=flat-square)](https://www.python.org/downloads/)
 [![LangGraph](https://img.shields.io/badge/LangGraph-0.1+-orange.svg?style=flat-square)](https://github.com/langchain-ai/langgraph)
@@ -95,7 +98,23 @@ Enter your analytical question (What is the total revenue by product category?):
 ✅ Dynamic Plotly Chart generated at: outputs/dashboard.html
 
 Generated Dashboard Artifact
-File Location: file:///Volumes/External%20SSD/Projects/Agentic%20AI/text-to-sql-chart-agent/outputs/dashboard.html
+File Location: outputs/dashboard.html
 Layout: 2x2 Light-Themed Professional Subplots (Bar Chart, Proportional Distribution, Trend Trajectory, and Data Summary Overview Table) with a clean white canvas background.
 
+---
 
+## 🧪 Development
+
+```bash
+cp .env.example .env   # then fill in your local settings (never commit .env)
+pip install ruff pytest
+ruff check .      # lint
+ruff format .     # auto-format
+pytest            # run the test suite
+```
+
+Every push and pull request runs the same checks in GitHub Actions (`.github/workflows/ci.yml`).
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
